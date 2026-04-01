@@ -1,0 +1,10 @@
+importFrom(dplyr, mutate, summarise, group_by, ungroup, rowwise,
+           select, filter, case_when)
+importFrom(tidyr, pivot_longer)
+importFrom(ggplot2, ggplot, aes, geom_line, geom_tile, theme_minimal,
+           labs, coord_cartesian)
+importFrom(viridis, scale_fill_viridis)
+importFrom(DT, datatable)
+importFrom(MCMCpack, rdirichlet)
+importFrom("stats", "aggregate")
+exportPattern("^[[:alpha:]]+")
